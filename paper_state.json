@@ -10,9 +10,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 81341.7,
-   "last_close": 49208.07
+   "last_close": 49898.97
   },
   "ETH/USDT": {
    "name": "ETH/USDT",
@@ -22,9 +22,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 2360.29,
-   "last_close": 1560.92
+   "last_close": 1588.96
   },
   "BNB/USDT": {
    "name": "BNB/USDT",
@@ -34,9 +34,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 758.74,
-   "last_close": 463.7
+   "last_close": 467.6
   },
   "XRP/USDT": {
    "name": "XRP/USDT",
@@ -46,9 +46,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 1.3251,
-   "last_close": 0.8111
+   "last_close": 0.8191
   },
   "ADA/USDT": {
    "name": "ADA/USDT",
@@ -58,9 +58,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 0.20591,
-   "last_close": 0.13131
+   "last_close": 0.1308
   },
   "DOGE/USDT": {
    "name": "DOGE/USDT",
@@ -70,9 +70,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 0.07982,
-   "last_close": 0.05024
+   "last_close": 0.0504
   },
   "SOL/USDT": {
    "name": "SOL/USDT",
@@ -82,9 +82,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 102.47,
-   "last_close": 61.23
+   "last_close": 61.37
   },
   "LTC/USDT": {
    "name": "LTC/USDT",
@@ -94,9 +94,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 59.26,
-   "last_close": 42.62
+   "last_close": 42.25
   },
   "LINK/USDT": {
    "name": "LINK/USDT",
@@ -106,9 +106,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 11.812,
-   "last_close": 7.953
+   "last_close": 7.958
   },
   "AVAX/USDT": {
    "name": "AVAX/USDT",
@@ -118,9 +118,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 9.015,
-   "last_close": 5.979
+   "last_close": 5.937
   },
   "DOT/USDT": {
    "name": "DOT/USDT",
@@ -130,9 +130,9 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 1.022,
-   "last_close": 0.552
+   "last_close": 0.557
   },
   "TRX/USDT": {
    "name": "TRX/USDT",
@@ -142,7 +142,7 @@
    "pos": null,
    "pend_in": false,
    "pend_out": false,
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "start_price": 0.33,
    "last_close": 0.2868
   }
